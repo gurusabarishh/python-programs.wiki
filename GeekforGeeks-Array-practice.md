@@ -40,3 +40,43 @@ Index element: 50
 ```
 
 ***
+
+
+# 2. Given an integer array A of size N, find sum of elements in it.
+### Input format
+First line contains an integer denoting the test cases 'T'. T testcases follow. Each testcase contains two lines of input. First line contains N the size of the array A. The second line contains the elements of the array.
+
+### Answer in Python
+```Python
+Test_cases = int(input())
+Array_Sum = []
+
+for i in range(Test_cases):
+    Lst = []
+    size = int(input())
+    elements = input().split(" ", size)
+    for j in elements:
+        Lst.append(int(j))
+    Array_Sum.append(sum(Lst))
+
+for k in Array_Sum:
+    print(k)
+```
+
+### Input
+```
+2
+3
+3 2 1
+4
+1 2 3 4
+```
+
+### Output
+```
+6
+10
+```
+
+
+***
