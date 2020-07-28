@@ -1,4 +1,3 @@
-# GeekforGeeks array practice
 [https://practice.geeksforgeeks.org/explore/?category%5B%5D=Arrays&page=1](https://practice.geeksforgeeks.org/explore/?category%5B%5D=Arrays&page=1)
 
 ***
@@ -8,7 +7,7 @@
 ### Input format
 First line of input contains an integer T, which denotes the number of testcases. For each testcase,  there will be two lines. The first line contains two space separated integers N and I, where N denotes the number of elements in the array and I denotes the index whose element has to be printed, and second line contains N space separated integers which denotes the elements of array.
 
-### Answer
+### Answer in Python
 ```python
 final_elements = []
 
