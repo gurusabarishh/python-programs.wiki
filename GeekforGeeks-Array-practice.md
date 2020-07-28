@@ -1,12 +1,10 @@
-[https://practice.geeksforgeeks.org/explore/?category%5B%5D=Arrays&page=1](https://practice.geeksforgeeks.org/explore/?category%5B%5D=Arrays&page=1)
-
+[https://practice.geeksforgeeks.org/explore/?category%5B%5D=Arrays](https://practice.geeksforgeeks.org/explore/?category%5B%5D=Arrays&page=1)
 ***
 
 
 # 1. Given an array A[] of N integers and an index I. Your task is to print the element present at index I in the array.
 ### Input format
 First line of input contains an integer T, which denotes the number of testcases. For each testcase,  there will be two lines. The first line contains two space separated integers N and I, where N denotes the number of elements in the array and I denotes the index whose element has to be printed, and second line contains N space separated integers which denotes the elements of array.
-
 ### Answer in Python
 ```python
 final_elements = []
@@ -23,7 +21,6 @@ for i in range(Test_cases):
 for k in final_elements:
     print("Index element:", k)
 ```
-
 ### Input
 ```
 2
@@ -32,20 +29,17 @@ for k in final_elements:
 7 4
 10 20 30 40 50 60 70
 ```
-
 ### Output
 ```
 Index element: 30
 Index element: 50
 ```
 
+
 ***
-
-
 # 2. Given an integer array A of size N, find sum of elements in it.
 ### Input format
 First line contains an integer denoting the test cases 'T'. T testcases follow. Each testcase contains two lines of input. First line contains N the size of the array A. The second line contains the elements of the array.
-
 ### Answer in Python
 ```Python
 Test_cases = int(input())
@@ -62,7 +56,6 @@ for i in range(Test_cases):
 for k in Array_Sum:
     print(k)
 ```
-
 ### Input
 ```
 2
@@ -71,11 +64,45 @@ for k in Array_Sum:
 4
 1 2 3 4
 ```
-
 ### Output
 ```
 6
 10
+```
+
+
+***
+# 3. Your friend is new to programming. He is given a task in the school to find the total number of alphabets in camel case in a string S. Help your friend in doing so.
+### Input format
+The first line of input contains an integer T, denoting the number of testcases. For each testcase there will be single line containing string S as an input.
+### Answer in Python
+```Python
+Test_cases = int(input())
+Camel_case = []
+
+for i in range(Test_cases):
+    String = input()
+    count = 0
+    for j in String:
+        if(ord(j)<=95 and ord(j)>=65):
+            count = count+1
+    Camel_case.append(count)
+        
+for k in Camel_case:
+    print(k)
+```
+### Input
+```
+3
+ckjkUUYII
+HKJT
+njnnk
+```
+### Output
+```
+5
+4
+0
 ```
 
 
