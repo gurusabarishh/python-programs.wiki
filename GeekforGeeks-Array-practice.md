@@ -146,3 +146,47 @@ GeeksforGeeks
 
 
 ***
+# 5. Calculate the product of all the elements in an array.
+### Input format
+The first line of input contains an integer T denoting the number of test cases. Then T test cases follow. Each test case consist of two lines . The first line of each test case contains an integer N.The second line of each test case contains N space separated integers denoting elements of the array A[ ].
+### Answer in Python
+```Python
+def product(test):
+    products = []
+    for i in range(test):
+        lst = []
+        size = int(input())
+        elements = input().split(" ", size)  #get the elements
+        # find the product
+        multi = 1
+        for j in elements:
+            try:
+                multi = multi*int(float(j))
+            except:
+                pass
+        products.append(multi)
+        elements.clear()
+        lst.clear()
+    #print the product    
+    for i in products:
+        print(i)
+
+Test_cases = int(input())
+product(Test_cases)
+```
+### Input
+```
+2
+5
+1 2 3 4 5
+10
+5 5 5 5 5 5 5 5 5 5
+```
+### Output
+```
+120
+9765625
+```
+
+
+***
