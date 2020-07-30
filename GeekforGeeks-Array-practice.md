@@ -236,3 +236,39 @@ secondlarge(Test_cases)
 
 
 ***
+# 7. Given an array a[] of size N. The task is to find the largest element in it.
+### Input format
+The first line of input contains an integer T, denoting the number of testcases. Then T test cases follow. Each test case contains an integer N , the number of elements in the array. Then next line contains N integers of the array separated by space.
+### Answer in Python
+```Python
+def largest(test):
+    largest = []
+    for i in range(test):
+        size = int(input())
+        elements = input().split(" ", size)
+        lst = []
+        for j in elements:
+            lst.append(int(j))
+        largest.append(max(lst))
+    for i in largest:
+        print(i)
+        
+Test_cases = int(input())
+largest(Test_cases)
+```
+### Input
+```
+2
+5
+10 324 45 90 9808
+7
+1 2 0 3 2 4 5
+```
+### Output
+```
+9808
+5
+```
+
+
+***
