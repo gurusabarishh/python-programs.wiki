@@ -190,3 +190,49 @@ product(Test_cases)
 
 
 ***
+# 6. Given an array A of size N, print second largest element from an array.
+### Input format
+The first line of input contains an integer T denoting the number of test cases. T testcases follow. Each testcase contains two lines of input. The first line contains an integer N denoting the size of the array. The second line contains the N space seperated intgers of the array
+### Answer in Python
+```Python
+def secondlarge(test):
+    largest = []
+    for i in range(test):
+        lst = []
+        index = []
+        size = int(input())
+        elements = input().split(" ", size)
+        for j in elements:
+            try:
+                lst.append(int(j))
+            except:
+                pass
+        mx = max(lst)
+        for k in range(len(lst)):
+            if(lst[k]==mx):
+                index.append(k)
+        for l in index:
+            lst.pop(l)
+        largest.append(max(lst))
+    for i in largest:
+        print(i)
+
+Test_cases = int(input())
+secondlarge(Test_cases)
+```
+### Input
+```
+2
+5
+89 24 75 11 23
+6
+56 42 21 23 65 20
+```
+### Output
+```
+75
+56
+```
+
+
+***
