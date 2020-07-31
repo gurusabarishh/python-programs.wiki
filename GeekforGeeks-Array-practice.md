@@ -305,3 +305,35 @@ if __name__=="__main__":
 
 
 ***
+# 9. Write a program to find the sum of the given series 1+2+3+ . . . . . .(N terms) 
+### Input format
+The first line of input contains an integer, the number of test cases T. Each test case should contain a positive integer N.
+### Answer in Python
+```Python
+def sumseries(num):
+    sum = 0
+    for i in range(1,num+1,1):
+        sum += i
+    print(sum)
+    
+
+if __name__=="__main__":
+    t=int(input())
+    for i in range(t):
+        n=int(input())
+        sumseries(n)
+```
+### Input
+```
+2
+1
+5
+```
+### Output
+```
+1
+15
+```
+
+
+***
