@@ -272,3 +272,36 @@ largest(Test_cases)
 
 
 ***
+# 8. You are given an array A of size N. You need to print elements of A in alternate order.
+### Input format
+The first line of input contains T denoting the number of testcases. T testcases follow. Each test case contains two lines of input. The first line contains N and the second line contains the elements of the array.
+### Answer in Python
+```Python
+def printAl(arr,n):
+    for i in range(0,n,2):
+        print(arr[i],end=" ")
+
+if __name__=="__main__":
+    t=int(input())
+    for i in range(t):
+        n=int(input())
+        arr=list(map(int,input().split()))
+        printAl(arr,n)
+        print()
+```
+### Input
+```
+2
+4
+1 2 3 4
+5
+1 2 3 4 5
+```
+### Output
+```
+1 3
+1 3 5
+```
+
+
+***
