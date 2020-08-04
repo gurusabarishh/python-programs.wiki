@@ -337,3 +337,48 @@ if __name__=="__main__":
 
 
 ***
+# 10. Given a Integer array A[] of n elements. Your task is to complete the function PalinArray. Which will return 1 if all the elements of the Array are palindrome otherwise it will return 0.
+### Input format
+The first line of input contains an integer denoting the no of test cases. Then T test cases follow. Each test case contains two lines. The first line of input contains an integer n denoting the size of the arrays. In the second line are N space separated values of the array A[].
+### Ans in Python
+```Python
+def isPalindrome(N): 
+    str1 = "" + str(N) 
+    for i in range(len(str1)//2): 
+        if (str1[i] != str1[len(str1)- 1- i]): 
+            return False
+    return True
+
+def PalinArray(arr ,n):
+    for i in range(n): 
+        ans = isPalindrome(arr[i]) 
+        if (ans == False): 
+            return False
+    return True
+
+if __name__=='__main__':
+    t=int(input())
+    for i in range(t):
+        n = int(input())
+        arr = list(map(int, input().strip().split()))
+        if PalinArray(arr, n):
+            print(1)
+        else:
+            print(0)
+```
+### Input
+```
+2
+5
+111 222 333 444 555
+3
+121 131 20
+```
+### Output
+```
+1
+0
+```
+
+
+***
