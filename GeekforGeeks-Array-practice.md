@@ -525,3 +525,39 @@ for i in range(T):
 
 
 ***
+# 15. Given an array C[], write a program that prints 1 if array is sorted in non-decreasing order, else prints 0.
+### Input format
+The first line of input contains an integer T denoting the number of test cases. For each test case there will be two lines. First line contains the size of the array N. Second line contains N space seperated integers of the array C[i].
+### Answer in Python
+```Python
+def check(lst, l):
+    for i in range(l):
+        if lst[0]<=lst[i]:
+            sort = 1
+        else:
+            sort = 0
+            break
+    print(sort)
+
+T = int(input())
+for i in range(T):
+    n = int(input())
+    arr = list(map(int, input().split()))
+    check(arr, n)
+```
+### Input
+```
+2
+5
+10 20 30 40 50
+6
+90 80 100 70 40 30
+```
+### Output
+```
+1
+0
+```
+
+
+***
