@@ -456,3 +456,40 @@ for i in range(T):
 
 
 ***
+# 13. Given an sorted array A of size N. Find number of elements which are less than or equal to given element X.
+### Input format
+The first line of input contains an integer T denoting the number of test cases. Then T test cases follow. Each testcase contains 3 lines of input. The first line contains an integer N denoting the size of the array. Then the next line contains N space separated integers forming the array. The third line contains an element X.
+### Answer in Python
+```Python
+def check(lst, l, sm):
+    count = 0
+    for i in range(l):
+        if(lst[i]<=sm):
+            count+=1
+    print(count)
+
+
+T = int(input())
+for i in range(T):
+    n = int(input())
+    arr = list(map(int, input().split()))
+    ele = int(input())
+    check(arr, n, ele)
+```
+### Input
+```
+2
+6
+1 2 4 5 8 10
+9
+7
+1 2 2 2 5 7 9
+```
+### Output
+```
+5
+4
+```
+
+
+***
