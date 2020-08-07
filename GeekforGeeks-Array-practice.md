@@ -382,3 +382,38 @@ if __name__=='__main__':
 
 
 ***
+# 11. Given an array A[ ], find maximum and minimum elements from the array.
+### Input format
+The first line of input contains an integer T, denoting the number of testcases. The description of T testcases follows. The first line of each testcase contains a single integer N denoting the size of array. The second line contains N space-separated integers A1, A2, ..., AN denoting the elements of the array.
+### Answer in Python
+```Python
+def sort(lst, l):
+    for i in range(l):
+        for j in range(l-1-i):
+            if(lst[j]>lst[j+1]):
+                lst[j], lst[j+1] = lst[j+1], lst[j]
+    print(lst[-1], lst[0])
+
+
+T = int(input())
+for i in range(T):
+    n = int(input())
+    arr = list(map(int, input().split()))
+    sort(arr, n)
+```
+### Input
+```
+2
+4
+5 4 2 1
+1
+8
+```
+### Output
+```
+5 1
+8 8
+```
+
+
+***
