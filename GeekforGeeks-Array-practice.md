@@ -677,3 +677,32 @@ for i in range(T):
 
 
 ***
+# 19. Given an array, print all its elements.
+### Input format
+The first line of the input contains T denoting the total number of testcases. The first line of each testcase contains N denoting the size of array. The second line contains N space separated positive integers denoting the elements of array.
+### Answer in Python
+```Python
+def array(lst, l):
+    for i in range(l):
+        print(lst[i],end=" ")
+    print()
+
+T = int(input())
+for i in range(T):
+    n = int(input())
+    arr = list(map(int, input().split()))
+    array(arr, n)
+```
+### Input
+```
+1
+5
+1 2 3 4 5
+```
+### Output
+```
+1 2 3 4 5
+```
+
+
+***
