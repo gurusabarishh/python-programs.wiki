@@ -417,3 +417,42 @@ for i in range(T):
 
 
 ***
+# 12. Given an array of N distinct elements, the task is to find all elements in array except two greatest elements.
+### Input format
+The first line of input contains an integer T denoting the number of test cases. Each test case contains two lines. The first line of input contains an integer N denoting the size of the array. Then in the next line are N space separated array elements.
+### Answer in Python
+```Python
+def sort(lst, l):
+    for i in range(l):
+        for j in range(l-1-i):
+            if(lst[j]>lst[j+1]):
+                lst[j], lst[j+1] = lst[j+1], lst[j]
+    lst.pop(-1)
+    lst.pop(-1)
+    for i in lst:
+        print(i,end=" ")
+    print()
+
+
+T = int(input())
+for i in range(T):
+    n = int(input())
+    arr = list(map(int, input().split()))
+    sort(arr, n)
+```
+### Input
+```
+2
+5
+2 8 7 1 5
+6
+7 -2 3 4 9 -1
+```
+### Output
+```
+1 2 5
+-2 -1 3 4
+```
+
+
+***
