@@ -777,3 +777,43 @@ for i in range(T):
 
 
 ***
+# 22. Given an unsorted array Arr[] of N integers and a Key which is present in this array. You need to write a program to find the start index( index where the element is first found from left in the array ) and end index( index where the element is first found from right in the array ).
+### Input format
+Fisrt line of input contains an integer T which denotes the number of test cases. First line of each test case contains a single integer N which denotes the number of elements in the array. Second line of each test case contains N space separated integers. Third line of each test case contains the key to be searched.
+### Answer in Python
+```Python
+def index(lst, l, ele):
+    index = []
+    for i in range(l):
+        if lst[i]==ele:
+            index.append(i)
+    if len(index)==0:
+        print(-1)
+    else:
+        print(index[0], index[-1])
+
+T = int(input())
+for i in range(T):
+    n = int(input())
+    arr = list(map(int, input().split()))
+    num = int(input())
+    index(arr, n, num)
+```
+### Input
+```
+2
+6
+1 2 3 4 5 5
+5
+6
+6 5 4 3 1 2
+4
+```
+### Output
+```
+4 5
+2 2
+```
+
+
+***
