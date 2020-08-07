@@ -706,3 +706,32 @@ for i in range(T):
 
 
 ***
+# 20. Given an array A of size N, print the reverse of it.
+### Input format
+First line contains an integer denoting the test cases 'T'. T testcases follow. Each testcase contains two lines of input. First line contains N the size of the array A. The second line contains the elements of the array.
+### Answer in Python
+```Python
+def array(lst, l):
+    for i in range(l-1,-1,-1):
+        print(lst[i],end=" ")
+    print()
+
+T = int(input())
+for i in range(T):
+    n = int(input())
+    arr = list(map(int, input().split()))
+    array(arr, n)
+```
+### Input
+```
+1
+4
+1 2 3 4
+```
+### Output
+```
+4 3 2 1
+```
+
+
+***
