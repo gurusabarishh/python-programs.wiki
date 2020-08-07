@@ -735,3 +735,45 @@ for i in range(T):
 
 
 ***
+# 21. Given a sorted array and a value x, find the number of array elements less than or equal to x and elements more than or equal to x.
+### Input format
+The first line of input contains an integer T denoting the number of test cases. For each test case there will be two lines. The first line contains the two space seperated integers N and x, where N is the size of array. Second line contains the space seperated integers of the array C[i].
+### Answer in Python
+```Python
+def check(lst, n):
+    small, large = 0, 0
+    for i in range(n[0]):
+        if n[-1]>lst[i]:
+            small+=1
+        elif n[-1]<lst[i]:
+            large+=1
+        else:
+            small+=1
+            large+=1
+    print(small, large)
+
+T = int(input())
+for i in range(T):
+    nums = list(map(int, input().split()))
+    arr = list(map(int, input().split()))
+    check(arr, nums)
+```
+### Input
+```
+3
+7 0
+1 2 8 10 11 12 19
+7 5
+1 2 8 10 11 12 19
+7 10
+1 2 8 10 11 12 19
+```
+### Output
+```
+0 7
+2 5
+4 4
+```
+
+
+***
