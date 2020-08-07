@@ -642,3 +642,38 @@ for i in range(T):
 
 
 ***
+# 18. Given a stream of numbers, print average or mean of the stream at every point.
+### Input format
+The first line of input contains an integer T denoting the number of test cases.
+For each test case there will be two lines. The first line contains an integer N denoting the size of array C[], and second line contains N space seperated integers C[i].
+### Answer in Python
+```Python
+def mean(lst, l):
+    sum = 0
+    for i in range(l):
+        sum+=lst[i]
+        print(sum//(i+1), end=" ")
+    print()
+
+T = int(input())
+for i in range(T):
+    n = int(input())
+    arr = list(map(int, input().split()))
+    mean(arr, n)
+```
+### Input
+```
+2
+5
+10 20 30 40 50
+2
+12 2
+```
+### Output
+```
+10 15 20 25 30
+12 7
+```
+
+
+***
