@@ -607,3 +607,38 @@ for i in range(T):
 
 
 ***
+# 17. Given a array of length N, at each step it is reduced by 1 element. In the first step the maximum element would be removed, while in the second step minimum element of the remaining array would be removed, in the third step again the maximum and so on. Continue this till the array contains only 1 element. And print that final element remaining in the array.
+### Input format
+The first line contains a single integer T i.e. the number of test cases. The first line of each test case consists of a single integer N. The second and last line of each test case contains the N spaced integers .
+### Answer in Python
+```Python
+def remove(lst, l):
+    for i in range(l-1):
+        if(i%2==0):
+            lst.remove(max(lst))
+        else:
+            lst.remove(min(lst))
+    print(lst[0])
+
+T = int(input())
+for i in range(T):
+    n = int(input())
+    arr = list(map(int, input().split()))
+    remove(arr, n)
+```
+### Input
+```
+2
+7
+7 8 3 4 2 9 5
+8
+8 1 2 9 4 3 7 5
+```
+### Output
+```
+5
+4
+```
+
+
+***
