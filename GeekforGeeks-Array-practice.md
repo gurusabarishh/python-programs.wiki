@@ -817,3 +817,41 @@ for i in range(T):
 
 
 ***
+# 23. Given an array of size N and you have to tell whether the array is perfect or not. An array is said to be perfect if it's reverse array matches the original array. If the array is perfect then print "PERFECT" else print "NOT PERFECT".
+### Input format
+The first line of input contains an integer T denoting the number of test cases. Then T test cases follow. Each test case consists of two lines. First line of each test case contains an integer N (size of the array)and the second line contains N elements a0,a1,......aN-1 of an array .
+### Answer in Python
+```Python
+def isperfect(lst, l):
+    perfect = True
+    for i in range(l//2):
+        if lst[i]!=lst[-(i+1)]:
+            perfect = False
+            break
+    if perfect == True:
+        print("PERFECT")
+    else:
+        print("NOT PERFECT")
+
+T = int(input())
+for i in range(T):
+    n = int(input())
+    arr = list(map(int, input().split()))
+    isperfect(arr, n)
+```
+### Input
+```
+2
+5
+1 2 3 2 1
+5
+1 2 3 4 5
+```
+### Output
+```
+PERFECT
+NOT PERFECT
+```
+
+
+***
