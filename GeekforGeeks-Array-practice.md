@@ -855,3 +855,45 @@ NOT PERFECT
 
 
 ***
+# 24. Given a number N. Your task is to check whether it is fascinating or not.
+Fascinating Number : When a number( 3 digit or more) is multiplied by 2 and 3 ,and when both these products are concatenated with the original number, then it results in all digits from 1 to 9 present exactly once.
+### Input format
+First line contains number of test cases T. Then following T lines contains a positive integer N.
+### Answer in Python
+```Python
+def isfascinate(num):
+    if len(str(num))==3:
+        fasci_num = str(num) + str(num*2) + str(num*3)
+        fasci_lst = []
+        digits = [1,2,3,4,5,6,7,8,9]
+        for i in range(len(fasci_num)):
+            fasci_lst.append(int(fasci_num[i]))
+        for j in digits:
+            if j in fasci_lst:
+                fasci = "Fascinating"
+            else:
+                fasci = "Not Fascinating"
+                break
+        print(fasci)
+    else:
+        print("Number should be atleast three digits")
+
+T = int(input())
+for i in range(T):
+    n=int(input())
+    isfascinate(n)
+```
+### Input
+```
+2
+192
+853
+```
+### Output
+```
+1
+0
+```
+
+
+***
